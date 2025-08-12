@@ -1,0 +1,5 @@
+/* Minimal reset for the wrapper to avoid admin theme bleed when used in blocks or previews */
+.wpcn-wrapper .wpcn-prose {
+  max-width: 100%;
+}
+
